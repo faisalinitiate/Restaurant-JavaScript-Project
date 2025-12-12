@@ -87,10 +87,123 @@
 </section>
 
 <!-- Slider Content Starts -->
+ <!-- ===================== Featured Dishes Section ===================== -->
+<section id="menu" class="featured-dishes">
+  <div class="container">
+    <h2 class="section-title">Our Featured Dishes</h2>
+    <p class="section-subtitle">Handpicked favorites prepared with passion.</p>
+
+    <div class="dish-carousel" aria-roledescription="carousel">
+      <button class="carousel-btn prev" aria-label="Previous dish"><i class="fas fa-chevron-left"></i></button>
+
+      <div class="carousel-viewport" id="dishViewport">
+        <div class="carousel-track" id="dishCarousel">
+          <div class="carousel-slide" tabindex="0">
+            <img src="https://images.unsplash.com/photo-1600891964599-f61ba0e24092?auto=format&fit=crop&w=600&q=80" alt="Italian Pasta">
+            <h3>Italian Pasta</h3>
+            <p>Freshly made pasta with rich tomato sauce.</p>
+          </div>
+
+          <div class="carousel-slide" tabindex="0">
+            <img src="https://images.unsplash.com/photo-1543353071-873f17a7a088?auto=format&fit=crop&w=600&q=80" alt="Grilled Steak">
+            <h3>Grilled Steak</h3>
+            <p>Perfectly seasoned steak grilled to perfection.</p>
+          </div>
+
+          <div class="carousel-slide" tabindex="0">
+            <img src="https://images.unsplash.com/photo-1562967914-608f82629710?auto=format&fit=crop&w=600&q=80" alt="Fresh Sushi">
+            <h3>Fresh Sushi</h3>
+            <p>Premium sushi made with organic ingredients.</p>
+          </div>
+
+          <div class="carousel-slide" tabindex="0">
+            <img src="https://images.unsplash.com/photo-1525755662778-989d0524087e?auto=format&fit=crop&w=600&q=80" alt="Veggie Salad">
+            <h3>Veggie Salad</h3>
+            <p>Crisp greens with seasonal toppings and house dressing.</p>
+          </div>
+        </div>
+      </div>
+
+      <button class="carousel-btn next" aria-label="Next dish"><i class="fas fa-chevron-right"></i></button>
+    </div>
+  </div>
+</section>
+<!-- ===================== End Featured Dishes Section ===================== -->
+<!-- ===================== About Us Section ===================== -->
+<section id="about" class="about-section">
+  <div class="about-container">
+
+    <!-- Left Image -->
+    <div class="about-image">
+      <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80" 
+           alt="Restaurant interior">
+    </div>
+
+    <!-- Right Content -->
+    <div class="about-content">
+      <h2 class="about-title">About Us</h2>
+      <p class="about-subtitle">Crafting unforgettable food experiences since day one.</p>
+
+      <p class="about-text">
+        We are committed to delivering an authentic dining experience that blends flavor, ambience, 
+        and exceptional service. From handpicked ingredients to carefully curated recipes, every dish
+        tells a story of passion and dedication.
+      </p>
+
+      <p class="about-text">
+        Whether you're enjoying a cozy dinner, a family gathering, or a special celebration, our team
+        works tirelessly to bring you moments worth savoring. Welcome to a place where food is crafted
+        with heart.
+      </p>
+
+      <a href="#menu" class="about-btn">Explore Our Menu</a>
+    </div>
+  </div>
+</section>
+<!-- ===================== End About Us Section ===================== -->
+
+<!-- ===================== Contact Section ===================== -->
+<section id="contact" class="contact-section">
+  <div class="contact-container">
+
+    <h2 class="contact-title">Get in Touch</h2>
+    <p class="contact-subtitle">We'd love to hear from you! Send us a message below.</p>
+
+    <form class="contact-form" id="contactForm">
+      
+      <div class="form-group">
+        <label for="name">Your Name</label>
+        <input type="text" id="name" placeholder="Enter your full name" required>
+      </div>
+
+      <div class="form-group">
+        <label for="email">Email Address</label>
+        <input type="email" id="email" placeholder="Enter a valid email" required>
+      </div>
+
+      <div class="form-group">
+        <label for="subject">Subject</label>
+        <input type="text" id="subject" placeholder="Message subject" required>
+      </div>
+
+      <div class="form-group full">
+        <label for="message">Your Message</label>
+        <textarea id="message" rows="5" placeholder="Write your message here..." required></textarea>
+      </div>
+
+      <button type="submit" class="contact-btn">Send Message</button>
+
+    </form>
+  </div>
+</section>
+<!-- ===================== End Contact Section ===================== -->
 
 <!-- Employee Chef Card Section Starts-->
-
+<h2 class="section-heading">Our Team</h2>
 <div class="chef-cards">
+  <!-- Our Team Heading -->
+
+
   <article class="chef-card">
     <img src="https://randomuser.me/api/portraits/men/45.jpg" alt="Chef Marco" />
     <h3>Marco Valento</h3>
